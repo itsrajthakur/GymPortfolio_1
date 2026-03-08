@@ -1,0 +1,31 @@
+body{
+font-family: Arial;
+}
+
+.hero{
+height:90vh;
+background:url('https://images.unsplash.com/photo-1583454110551-21f2fa2afe61') center/cover;
+display:flex;
+align-items:center;
+}
+
+.hero h1{
+font-size:60px;
+}
+
+.service-card{
+transition:0.3s;
+}
+
+.service-card:hover{
+transform:translateY(-10px);
+box-shadow:0 10px 20px rgba(0,0,0,0.2);
+}
+
+.price-card{
+transition:0.3s;
+}
+
+.price-card:hover{
+transform:scale(1.05);
+}
